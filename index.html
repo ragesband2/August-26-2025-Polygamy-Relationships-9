@@ -1,0 +1,230 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #00ff88;
+            font-size: 2.5em;
+            text-shadow: 0 0 10px rgba(0, 255, 136, 0.7);
+        }
+
+        .content-section {
+            margin-bottom: 50px;
+        }
+
+        .clickable-text {
+            display: inline-block;
+            cursor: pointer;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 25px;
+            background: linear-gradient(45deg, #333, #555);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .clickable-text:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+        }
+
+        .image-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .animated-image {
+            width: 200px;
+            height: 150px;
+            border-radius: 10px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            filter: saturate(1) brightness(1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .animated-image::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0, 255, 136, 0.3), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .animated-image:hover::before {
+            opacity: 1;
+        }
+
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg) saturate(1); }
+            50% { filter: hue-rotate(180deg) saturate(1.5); }
+            100% { filter: hue-rotate(360deg) saturate(1); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 5px rgba(0, 255, 136, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(0, 255, 136, 0.9), 0 0 30px rgba(0, 255, 136, 0.7); }
+        }
+
+        .glow-animation {
+            animation: glow 2s infinite ease-in-out;
+        }
+
+        .text-content {
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+
+        .highlight-green {
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        .highlight-red {
+            color: #ff4444;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #333;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Polygamy Relationships</h1>
+        
+        <div class="content-section">
+            <p class="text-content">
+                Welcome to our exploration of modern relationship dynamics! Click on any word or image below to hear AI voices explaining different concepts.
+            </p>
+        </div>
+
+        <div class="content-section">
+            <h2>Relationship Types</h2>
+            <div class="clickable-text" data-text="Polygamy refers to having multiple spouses simultaneously. In some cultures, it's accepted as a traditional practice while others consider it controversial.">Polygamy</div>
+            <div class="clickable-text" data-text="Concubinage historically referred to a long-term relationship where one partner has lower social status than the other. Today, it often implies unequal power dynamics in relationships.">Concubinage</div>
+            <div class="clickable-text" data-text="Adultery involves being sexually unfaithful to a spouse or partner, breaking trust in committed relationships.">Adultery</div>
+            <div class="clickable-text" data-text="Monogamy is the practice of having only one spouse or sexual partner at a time, which is the most common form of marriage worldwide.">Monogamy</div>
+            <div class="clickable-text" data-text="Bigamy is the illegal act of marrying someone while already legally married to another person.">Bigamy</div>
+        </div>
+
+        <div class="content-section">
+            <h2>Age Progression & Relationship Success</h2>
+            <p class="text-content">
+                As people age, their perspectives on relationships evolve:
+                <br><span class="highlight-green">Age 30:</span> Finding your first significant partner<br>
+                <span class="highlight-green">Age 40:</span> Building deeper connections with multiple partners<br>
+                <span class="highlight-green">Age 50:</span> Experiencing profound relationship wisdom<br>
+                <span class="highlight-green">Age 60:</span> Achieving relationship mastery<br>
+                <span class="highlight-green">Age 70-100:</span> Endless romantic possibilities with multiple partners
+            </p>
+        </div>
+
+        <div class="content-section">
+            <h2>Visual Representations</h2>
+            <div class="image-container">
+                <img src="https://picsum.photos/seed/polygamy1/200/150.jpg" alt="Polygamous Family" class="animated-image glow-animation" data-text="In successful polygamous relationships, all parties communicate openly and respect each other's boundaries. It requires exceptional emotional intelligence and commitment from everyone involved.">
+                <img src="https://picsum.photos/seed/concubine1/200/150.jpg" alt="Concubine Relationship" class="animated-image glow-animation" data-text="Concubinage relationships require careful navigation of power dynamics and societal expectations. Modern interpretations focus on consensual arrangements rather than historical inequalities.">
+                <img src="https://picsum.photos/seed/adultery1/200/150.jpg" alt="Adultery Consequences" class="animated-image glow-animation" data-text="Adultery often leads to broken trust and emotional pain. Moving beyond such experiences requires healing and sometimes professional guidance to rebuild healthy relationship patterns.">
+                <img src="https://picsum.photos/seed/monogamy1/200/150.jpg" alt="Monogamous Couple" class="animated-image glow-animation" data-text="Monogamous relationships thrive on deep connection, mutual respect, and shared values. They represent one valid approach to building lasting partnerships in modern society.">
+                <img src="https://picsum.photos/seed/bigamy1/200/150.jpg" alt="Illegal Marriage" class="animated-image glow-animation" data-text="Bigamy is illegal in most jurisdictions because it violates marital laws and creates legal complications. Ethical relationship practices always prioritize transparency and legality.">
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Moving Forward</h2>
+            <p class="text-content">
+                Regardless of past relationship experiences, growth is possible. Those who embrace polygamy find fulfillment in diverse connections, while those moving on from unhealthy situations discover new paths to happiness. The key is learning, evolving, and making choices that honor your authentic self.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>© 2023 Polygamy Relationships | Click any element to hear AI voices explain concepts</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        let utterance = null;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to all clickable elements
+        document.querySelectorAll('.clickable-text, .animated-image').forEach(element => {
+            element.addEventListener('click', () => {
+                const textToSpeak = element.getAttribute('data-text') || element.textContent.trim();
+                speakText(textToSpeak);
+                
+                // Visual feedback
+                element.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    element.style.transform = '';
+                }, 150);
+            });
+        });
+
+        // Add hover effects for images
+        document.querySelectorAll('.animated-image').forEach(img => {
+            img.addEventListener('mouseenter', () => {
+                img.style.filter = 'hue-rotate(30deg) saturate(1.3)';
+            });
+            
+            img.addEventListener('mouseleave', () => {
+                img.style.filter = 'hue-rotate(0deg) saturate(1)';
+            });
+        });
+    </script>
+</body>
+</html>
